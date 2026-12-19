@@ -1,0 +1,9 @@
+aws_region                  = "us-east-1"
+project_name                = "cloud-cost-intel"
+environment                 = "production"
+desired_count               = 2
+db_instance_class           = "db.t4g.micro"
+allowed_cidrs               = ["203.0.113.0/24"]
+demo_mode                   = true
+enable_deletion_protection  = true
+# container_image           = "123456789012.dkr.ecr.us-east-1.amazonaws.com/cloud-cost-intel-api:latest"
